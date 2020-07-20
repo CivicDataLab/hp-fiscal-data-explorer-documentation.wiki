@@ -1,0 +1,4 @@
+Following are the problems that users can face while accessing data from Himkosh:
+* Lack of metadata around different heads and stakeholders such as DDOs, HOA, Major Head, Minor Head etc. Due to this one needs to have expertise in budget and spending data to filter the records according to need.
+* The data is not present in a machine-readable format and is not downloadable from the portal, hence to download and analyse data you need to set up a data pipeline which will require expertise in curating and scrapping data on daily basis.
+* Lack of analysis tool around the data to grab quick insights across years and districts.
