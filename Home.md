@@ -7,11 +7,15 @@ CivicDataLab in collaboration with Center for Budget and Governance Accountabili
 Analysing this data has the potential to build stronger research as well as advocacy routes for the civil society organisations in their interactions with the concerned government authorities. Simplifying such complicated fiscal information at the sub-state level can potentially not only increase  transparency but also  bring about more public awareness and participation in the budgetary process
 Therefore in collaboration with Tech4Dev and CBGA we have developed a tool called Himachal Pradesh Fiscal Data Explorer. 
 
-Why was  Himachal Pradesh selected as our first target state?
+Why we selected Himachal Pradesh selected as our first target state?
 
 Himachal Pradesh’s finance department uploads the district wise expenditure and revenue data on daily basis on Himkosh of how different stakeholders. The data uploaded is granular and accessible as compared to other states. 
 
+### Why do we need fiscal data explorer?
 
+<p align = "center">
+<img src="https://github.com/CivicDataLab/hp-fiscal-data-explorer-documentation/blob/master/images/hpfde_images/rationale_hpfde.png" width="600">
+</p>
 
-## Target Problems
-This tool solves two-fold problems:  lack of easy accessibility to detailed information on state budgets and spending data in specific states and the lack of usability of such data due to the manner in which it is shared in the public domain. This tool as we envision will increase public participation in the budgetary process and Government accountability to a greater extent at different tiers of government.
+### What is Fiscal Data Explorer?
+Fiscal Data Explorer is a unique tool where citizens can explore both budgets and spending data of Himachal Pradesh in an easy to comprehend and simple to use manner
