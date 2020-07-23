@@ -1,7 +1,7 @@
 * [Background](https://github.com/CivicDataLab/hp-fiscal-data-explorer-documentation/wiki)
 * [About Himkosh and Tool's section data mapping](https://github.com/CivicDataLab/hp-fiscal-data-explorer-documentation/wiki/About-Himkosh-and-Tool's-section-data-mapping)
 * [Data Representation in Himkosh](https://github.com/CivicDataLab/hp-fiscal-data-explorer-documentation/wiki/Data-Representation-in-Himkosh)
-* [Problems in access data from Himkosh](https://github.com/CivicDataLab/hp-fiscal-data-explorer-documentation/wiki/Problems-in-access-data-from-Himkosh)
+* [Data Accessibility Issues in Himkosh](https://github.com/CivicDataLab/hp-fiscal-data-explorer-documentation/wiki/Data-Accessibility-Issues-in-Himkosh)
 * [Methodology and Data Pipeline](https://github.com/CivicDataLab/hp-fiscal-data-explorer-documentation/wiki/Methodology-and-Data-Pipeline)
 * [Sections and Features of the Tool](https://github.com/CivicDataLab/hp-fiscal-data-explorer-documentation/wiki/Sections-and-Features-of-the-Tool)
 * [Target Audience](https://github.com/CivicDataLab/hp-fiscal-data-explorer-documentation/wiki/Target-Audience)
