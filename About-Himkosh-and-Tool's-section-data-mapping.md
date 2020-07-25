@@ -1,5 +1,5 @@
 ## Himachal Pradesh's IFIMS - [Himkosh](https://himkosh.nic.in/default.aspx)
-Himkosh's [eKosh](https://himkosh.nic.in/eKoshlink.aspx) is the central information dissemination interface through the Internet for various stakeholders like Finance Department, HODs, DDOs, employees, AG, Pensioners etc. All kinds of MIS reports are available on this Interface in the public domain. We used this section of the portal to curate all the data used in HPFDE.
+Himkosh's [_**eKosh**_](https://himkosh.nic.in/eKoshlink.aspx) is the central information dissemination interface through the Internet for various stakeholders like Finance Department, HODs, DDOs, employees, AG, Pensioners etc. All kinds of MIS reports are available on this Interface in the public domain. We used this section of the portal to curate all the data used in HPFDE.
 
 ## Tool's section data mapping
 Following table provides brief information on links of data sources for each section in HPFDE:
