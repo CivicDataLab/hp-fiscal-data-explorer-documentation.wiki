@@ -19,7 +19,7 @@ To curate the data from _Himkosh's_ _eKosh_ section we followed the following st
   1. **ATDED**: Account Transfer Deduction
   1. **NetPayment**: Gross - (BTDED+ATDED)
 
-* To add the descriptions of the above-mentioned account heads we curated the descriptions present across _eKosh_. You can find the mapping here(Provide the link of mapping here)
+* To add the descriptions of the above-mentioned account heads we curated the descriptions present across _eKosh_. You can find the mapping [here](https://drive.google.com/drive/folders/1NsJ4KLSRAyQC4PZCuINeImBZQQZMzBKP?usp=sharing)
 * We ran scripts through the collected data to clean it and shape it in a form which is more consumable and storable. After cleaning the data had following fields
   1. **District**: Name of the district for which respective daily spending data is given	
   1. **Treasury_Code**: Every District has treasury through which it conducts transactions. Every Treasury has its own unique code
