@@ -10,14 +10,14 @@ To curate the data from _Himkosh's_ _eKosh_ section we followed the following st
 
   Description of columns:
   1. **DDODESC**: Drawing And Disbursing Officer's code and description
-  1. **Transdate**: The date of transaction
+  1. **TRANSDATE**: The date of transaction
   1. **DM.MAJ.SM.MIN.SMN.BUD.VC.PN.SOE**: These are account heads. Account Heads are meant to represent the nature of the income or expenditure, these also represent hierarchial money flow. Full form of `DM.MAJ.SM.MIN.SMN.BUD.VC.PN.SOE` -> Demand, Major, SubMajor, Minor, SubMinor, Budget, Voted Charged, PlanNonPlan,Statement Of Expenditure
-  1. **Voucher**
-  1. **Bills**: Number of bills generated for the transaction
-  1. **Gross**: Total Allotted amount
+  1. **VOUCHER**
+  1. **BILLS**: Number of bills generated for the transaction
+  1. **GROSS**: Total Allotted amount
   1. **BTDED**: Book Transfer Deduduction
   1. **ATDED**: Account Transfer Deduction
-  1. **NetPayment**: Gross - (BTDED+ATDED)
+  1. **NETPAYMENT**: Gross - (BTDED+ATDED)
 
 * To add the descriptions of the above-mentioned account heads we curated the descriptions present across _eKosh_. You can find the mapping [here](https://drive.google.com/drive/folders/1NsJ4KLSRAyQC4PZCuINeImBZQQZMzBKP?usp=sharing)
 * We ran scripts through the collected data to clean it and shape it in a form which is more consumable and storable. After cleaning the data had following fields
