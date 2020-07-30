@@ -53,7 +53,7 @@ To curate the data from _Himkosh's_ _eKosh_ section we followed the following st
 <img src="https://github.com/CivicDataLab/hp-fiscal-data-explorer-documentation/blob/master/images/hpfde_images/exp_district_wise_hpfde_1.png" width="550">
 </p>
 
-* As the data is uploaded daily on eKosh of daily spending and receipts, we automated all the steps mentioned above using open source Apache Airflow. 
+* As the data is uploaded daily on eKosh of daily spending and receipts, we automated all the steps mentioned above using open source [Apache Airflow](https://airflow.apache.org/). 
 
 ***
 
