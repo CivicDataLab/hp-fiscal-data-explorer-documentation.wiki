@@ -35,11 +35,12 @@ In the light of the pandemic, when it's becoming difficult for Government to kee
 </p>
 
 ### Additional features:
+
 Some of the additional features of this tool are:
-* Glossary to understand all the budgetary data related jargons used across this tool.
-* Every section has “more info” text where one can explore what that section is all about.
-* The filters have search functionality and help text to filter the departments and heads of interest
-* We also have a basic wiki in place where you can read more about our methodology used to develop the tool
-* The tables in all the sections are searchable, sortable and downloadable in machine readable format
+* Glossary to understand all the budgetary data related jargons used across this tool
+* “more info” option in every to explore what that section is all about
+* Search functionality in the filter to search the departments and heads of interest
+* Wiki to read more about the methodology used to develop the tool
+* Tables are searchable, sortable and downloadable in machine readable format across the tool
 
 
